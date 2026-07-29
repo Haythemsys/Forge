@@ -1,0 +1,391 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.motionforge"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+7-->INJECTED
+8        android:minSdkVersion="26"
+8-->INJECTED
+9        android:targetSdkVersion="35" />
+9-->INJECTED
+10
+11    <!-- Storage access for media files -->
+12    <uses-permission
+12-->/root/motionforge/app/src/main/AndroidManifest.xml:5:5-6:38
+13        android:name="android.permission.READ_EXTERNAL_STORAGE"
+13-->/root/motionforge/app/src/main/AndroidManifest.xml:5:22-77
+14        android:maxSdkVersion="32" />
+14-->/root/motionforge/app/src/main/AndroidManifest.xml:6:9-35
+15    <uses-permission
+15-->/root/motionforge/app/src/main/AndroidManifest.xml:7:5-8:38
+16        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+16-->/root/motionforge/app/src/main/AndroidManifest.xml:7:22-78
+17        android:maxSdkVersion="29" />
+17-->/root/motionforge/app/src/main/AndroidManifest.xml:8:9-35
+18    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+18-->/root/motionforge/app/src/main/AndroidManifest.xml:9:5-75
+18-->/root/motionforge/app/src/main/AndroidManifest.xml:9:22-72
+19    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+19-->/root/motionforge/app/src/main/AndroidManifest.xml:10:5-76
+19-->/root/motionforge/app/src/main/AndroidManifest.xml:10:22-73
+20    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+20-->/root/motionforge/app/src/main/AndroidManifest.xml:11:5-75
+20-->/root/motionforge/app/src/main/AndroidManifest.xml:11:22-72
+21
+22    <!-- Foreground service for export -->
+23    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+23-->/root/motionforge/app/src/main/AndroidManifest.xml:14:5-77
+23-->/root/motionforge/app/src/main/AndroidManifest.xml:14:22-74
+24    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+24-->/root/motionforge/app/src/main/AndroidManifest.xml:15:5-87
+24-->/root/motionforge/app/src/main/AndroidManifest.xml:15:22-84
+25    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+25-->/root/motionforge/app/src/main/AndroidManifest.xml:16:5-77
+25-->/root/motionforge/app/src/main/AndroidManifest.xml:16:22-74
+26
+27    <!-- Vibration for haptic feedback -->
+28    <uses-permission android:name="android.permission.VIBRATE" />
+28-->/root/motionforge/app/src/main/AndroidManifest.xml:19:5-66
+28-->/root/motionforge/app/src/main/AndroidManifest.xml:19:22-63
+29
+30    <uses-feature
+30-->/root/motionforge/app/src/main/AndroidManifest.xml:21:5-93
+31        android:name="android.hardware.vulkan.version"
+31-->/root/motionforge/app/src/main/AndroidManifest.xml:21:19-65
+32        android:required="false" />
+32-->/root/motionforge/app/src/main/AndroidManifest.xml:21:66-90
+33    <uses-feature
+33-->/root/motionforge/app/src/main/AndroidManifest.xml:22:5-93
+34        android:name="android.hardware.vulkan.compute"
+34-->/root/motionforge/app/src/main/AndroidManifest.xml:22:19-65
+35        android:required="false" />
+35-->/root/motionforge/app/src/main/AndroidManifest.xml:22:66-90
+36    <uses-feature
+36-->/root/motionforge/app/src/main/AndroidManifest.xml:23:5-91
+37        android:name="android.hardware.opengles.aep"
+37-->/root/motionforge/app/src/main/AndroidManifest.xml:23:19-63
+38        android:required="false" />
+38-->/root/motionforge/app/src/main/AndroidManifest.xml:23:64-88
+39
+40    <permission
+40-->[androidx.core:core:1.16.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/f734fd55a7e37aaa30b5eda9808b0ae6/transformed/core-1.16.0/AndroidManifest.xml:22:5-24:47
+41        android:name="com.motionforge.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+41-->[androidx.core:core:1.16.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/f734fd55a7e37aaa30b5eda9808b0ae6/transformed/core-1.16.0/AndroidManifest.xml:23:9-81
+42        android:protectionLevel="signature" />
+42-->[androidx.core:core:1.16.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/f734fd55a7e37aaa30b5eda9808b0ae6/transformed/core-1.16.0/AndroidManifest.xml:24:9-44
+43
+44    <uses-permission android:name="com.motionforge.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+44-->[androidx.core:core:1.16.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/f734fd55a7e37aaa30b5eda9808b0ae6/transformed/core-1.16.0/AndroidManifest.xml:26:5-97
+44-->[androidx.core:core:1.16.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/f734fd55a7e37aaa30b5eda9808b0ae6/transformed/core-1.16.0/AndroidManifest.xml:26:22-94
+45
+46    <application
+46-->/root/motionforge/app/src/main/AndroidManifest.xml:25:5-53:19
+47        android:name="com.motionforge.MotionForgeApp"
+47-->/root/motionforge/app/src/main/AndroidManifest.xml:26:9-39
+48        android:allowBackup="true"
+48-->/root/motionforge/app/src/main/AndroidManifest.xml:27:9-35
+49        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+49-->[androidx.core:core:1.16.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/f734fd55a7e37aaa30b5eda9808b0ae6/transformed/core-1.16.0/AndroidManifest.xml:28:18-86
+50        android:debuggable="true"
+51        android:extractNativeLibs="false"
+51-->INJECTED
+52        android:hardwareAccelerated="true"
+52-->/root/motionforge/app/src/main/AndroidManifest.xml:33:9-43
+53        android:icon="@mipmap/ic_launcher"
+53-->/root/motionforge/app/src/main/AndroidManifest.xml:28:9-43
+54        android:label="@string/app_name"
+54-->/root/motionforge/app/src/main/AndroidManifest.xml:29:9-41
+55        android:largeHeap="true"
+55-->/root/motionforge/app/src/main/AndroidManifest.xml:34:9-33
+56        android:roundIcon="@mipmap/ic_launcher_round"
+56-->/root/motionforge/app/src/main/AndroidManifest.xml:30:9-54
+57        android:supportsRtl="true"
+57-->/root/motionforge/app/src/main/AndroidManifest.xml:31:9-35
+58        android:theme="@style/Theme.MotionForge" >
+58-->/root/motionforge/app/src/main/AndroidManifest.xml:32:9-49
+59        <activity
+59-->/root/motionforge/app/src/main/AndroidManifest.xml:36:9-46:20
+60            android:name="com.motionforge.ui.MainActivity"
+60-->/root/motionforge/app/src/main/AndroidManifest.xml:37:13-44
+61            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+61-->/root/motionforge/app/src/main/AndroidManifest.xml:39:13-87
+62            android:exported="true"
+62-->/root/motionforge/app/src/main/AndroidManifest.xml:38:13-36
+63            android:theme="@style/Theme.MotionForge"
+63-->/root/motionforge/app/src/main/AndroidManifest.xml:41:13-53
+64            android:windowSoftInputMode="adjustResize" >
+64-->/root/motionforge/app/src/main/AndroidManifest.xml:40:13-55
+65            <intent-filter>
+65-->/root/motionforge/app/src/main/AndroidManifest.xml:42:13-45:29
+66                <action android:name="android.intent.action.MAIN" />
+66-->/root/motionforge/app/src/main/AndroidManifest.xml:43:17-69
+66-->/root/motionforge/app/src/main/AndroidManifest.xml:43:25-66
+67
+68                <category android:name="android.intent.category.LAUNCHER" />
+68-->/root/motionforge/app/src/main/AndroidManifest.xml:44:17-77
+68-->/root/motionforge/app/src/main/AndroidManifest.xml:44:27-74
+69            </intent-filter>
+70        </activity>
+71
+72        <service
+72-->/root/motionforge/app/src/main/AndroidManifest.xml:48:9-51:40
+73            android:name="com.motionforge.infrastructure.export.ExportForegroundService"
+73-->/root/motionforge/app/src/main/AndroidManifest.xml:49:13-74
+74            android:exported="false"
+74-->/root/motionforge/app/src/main/AndroidManifest.xml:51:13-37
+75            android:foregroundServiceType="dataSync" />
+75-->/root/motionforge/app/src/main/AndroidManifest.xml:50:13-53
+76
+77        <activity
+77-->[androidx.compose.ui:ui-tooling-android:1.11.4] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/fad17f21a32dd6e23c5d42e9a741b92e/transformed/ui-tooling/AndroidManifest.xml:23:9-25:39
+78            android:name="androidx.compose.ui.tooling.PreviewActivity"
+78-->[androidx.compose.ui:ui-tooling-android:1.11.4] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/fad17f21a32dd6e23c5d42e9a741b92e/transformed/ui-tooling/AndroidManifest.xml:24:13-71
+79            android:exported="true" />
+79-->[androidx.compose.ui:ui-tooling-android:1.11.4] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/fad17f21a32dd6e23c5d42e9a741b92e/transformed/ui-tooling/AndroidManifest.xml:25:13-36
+80        <activity
+80-->[androidx.compose.ui:ui-test-manifest:1.11.4] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/7351995761d1973b23cad1c6ffb5a895/transformed/ui-test-manifest-1.11.4/AndroidManifest.xml:23:9-26:79
+81            android:name="androidx.activity.ComponentActivity"
+81-->[androidx.compose.ui:ui-test-manifest:1.11.4] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/7351995761d1973b23cad1c6ffb5a895/transformed/ui-test-manifest-1.11.4/AndroidManifest.xml:24:13-63
+82            android:exported="true"
+82-->[androidx.compose.ui:ui-test-manifest:1.11.4] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/7351995761d1973b23cad1c6ffb5a895/transformed/ui-test-manifest-1.11.4/AndroidManifest.xml:25:13-36
+83            android:theme="@android:style/Theme.Material.Light.NoActionBar" />
+83-->[androidx.compose.ui:ui-test-manifest:1.11.4] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/7351995761d1973b23cad1c6ffb5a895/transformed/ui-test-manifest-1.11.4/AndroidManifest.xml:26:13-76
+84
+85        <provider
+85-->[androidx.emoji2:emoji2:1.4.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/3c75927173b2e3666d2da277aa864121/transformed/emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+86            android:name="androidx.startup.InitializationProvider"
+86-->[androidx.emoji2:emoji2:1.4.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/3c75927173b2e3666d2da277aa864121/transformed/emoji2-1.4.0/AndroidManifest.xml:25:13-67
+87            android:authorities="com.motionforge.androidx-startup"
+87-->[androidx.emoji2:emoji2:1.4.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/3c75927173b2e3666d2da277aa864121/transformed/emoji2-1.4.0/AndroidManifest.xml:26:13-68
+88            android:exported="false" >
+88-->[androidx.emoji2:emoji2:1.4.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/3c75927173b2e3666d2da277aa864121/transformed/emoji2-1.4.0/AndroidManifest.xml:27:13-37
+89            <meta-data
+89-->[androidx.emoji2:emoji2:1.4.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/3c75927173b2e3666d2da277aa864121/transformed/emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+90                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+90-->[androidx.emoji2:emoji2:1.4.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/3c75927173b2e3666d2da277aa864121/transformed/emoji2-1.4.0/AndroidManifest.xml:30:17-75
+91                android:value="androidx.startup" />
+91-->[androidx.emoji2:emoji2:1.4.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/3c75927173b2e3666d2da277aa864121/transformed/emoji2-1.4.0/AndroidManifest.xml:31:17-49
+92            <meta-data
+92-->[androidx.lifecycle:lifecycle-process:2.9.4] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/7d7df8781722108349ca3f9a419a6049/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:29:13-31:52
+93                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+93-->[androidx.lifecycle:lifecycle-process:2.9.4] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/7d7df8781722108349ca3f9a419a6049/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:30:17-78
+94                android:value="androidx.startup" />
+94-->[androidx.lifecycle:lifecycle-process:2.9.4] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/7d7df8781722108349ca3f9a419a6049/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:31:17-49
+95            <meta-data
+95-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/5042bc96c0880eb92740a25f88c8e51c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+96                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+96-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/5042bc96c0880eb92740a25f88c8e51c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+97                android:value="androidx.startup" />
+97-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/5042bc96c0880eb92740a25f88c8e51c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+98        </provider>
+99
+100        <uses-library
+100-->[androidx.window:window:1.5.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/f164bdde2cf76cf8aacc6dfd8ab2a3ef/transformed/window-1.5.0/AndroidManifest.xml:23:9-25:40
+101            android:name="androidx.window.extensions"
+101-->[androidx.window:window:1.5.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/f164bdde2cf76cf8aacc6dfd8ab2a3ef/transformed/window-1.5.0/AndroidManifest.xml:24:13-54
+102            android:required="false" />
+102-->[androidx.window:window:1.5.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/f164bdde2cf76cf8aacc6dfd8ab2a3ef/transformed/window-1.5.0/AndroidManifest.xml:25:13-37
+103        <uses-library
+103-->[androidx.window:window:1.5.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/f164bdde2cf76cf8aacc6dfd8ab2a3ef/transformed/window-1.5.0/AndroidManifest.xml:26:9-28:40
+104            android:name="androidx.window.sidecar"
+104-->[androidx.window:window:1.5.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/f164bdde2cf76cf8aacc6dfd8ab2a3ef/transformed/window-1.5.0/AndroidManifest.xml:27:13-51
+105            android:required="false" />
+105-->[androidx.window:window:1.5.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/f164bdde2cf76cf8aacc6dfd8ab2a3ef/transformed/window-1.5.0/AndroidManifest.xml:28:13-37
+106
+107        <provider
+107-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:32:9-40:20
+108            android:name="leakcanary.internal.LeakCanaryFileProvider"
+108-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:33:13-70
+109            android:authorities="com.squareup.leakcanary.fileprovider.com.motionforge"
+109-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:34:13-88
+110            android:exported="false"
+110-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:35:13-37
+111            android:grantUriPermissions="true" >
+111-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:36:13-47
+112            <meta-data
+112-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:37:13-39:66
+113                android:name="android.support.FILE_PROVIDER_PATHS"
+113-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:38:17-67
+114                android:resource="@xml/leak_canary_file_paths" />
+114-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:39:17-63
+115        </provider>
+116
+117        <activity
+117-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:42:9-73:20
+118            android:name="leakcanary.internal.activity.LeakActivity"
+118-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:43:13-69
+119            android:exported="true"
+119-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:44:13-36
+120            android:icon="@mipmap/leak_canary_icon"
+120-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:45:13-52
+121            android:label="@string/leak_canary_display_activity_label"
+121-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:46:13-71
+122            android:taskAffinity="com.squareup.leakcanary.com.motionforge"
+122-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:47:13-76
+123            android:theme="@style/leak_canary_LeakCanary.Base" >
+123-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:48:13-63
+124            <intent-filter android:label="@string/leak_canary_import_hprof_file" >
+124-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:49:13-72:29
+124-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:49:28-81
+125                <action android:name="android.intent.action.VIEW" />
+125-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:50:17-69
+125-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:50:25-66
+126
+127                <category android:name="android.intent.category.DEFAULT" />
+127-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:52:17-76
+127-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:52:27-73
+128                <category android:name="android.intent.category.BROWSABLE" />
+128-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:53:17-78
+128-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:53:27-75
+129
+130                <data android:scheme="file" />
+130-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:55:17-47
+130-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:55:23-44
+131                <data android:scheme="content" />
+131-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:55:17-47
+131-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:55:23-44
+132                <data android:mimeType="*/*" />
+132-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:55:17-47
+133                <data android:host="*" />
+133-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:55:17-47
+134                <data android:pathPattern=".*\\.hprof" />
+134-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:55:17-47
+135                <data android:pathPattern=".*\\..*\\.hprof" />
+135-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:55:17-47
+136                <data android:pathPattern=".*\\..*\\..*\\.hprof" />
+136-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:55:17-47
+137                <data android:pathPattern=".*\\..*\\..*\\..*\\.hprof" />
+137-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:55:17-47
+138                <data android:pathPattern=".*\\..*\\..*\\..*\\..*\\.hprof" />
+138-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:55:17-47
+139                <data android:pathPattern=".*\\..*\\..*\\..*\\..*\\..*\\.hprof" />
+139-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:55:17-47
+140                <data android:pathPattern=".*\\..*\\..*\\..*\\..*\\..*\\..*\\.hprof" />
+140-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:55:17-47
+141                <!--
+142            Since hprof isn't a standard MIME type, we have to declare such patterns.
+143            Most file providers will generate URIs including their own package name,
+144            which contains `.` characters that must be explicitly escaped in pathPattern.
+145            @see https://stackoverflow.com/a/31028507/703646
+146                -->
+147            </intent-filter>
+148        </activity>
+149
+150        <activity-alias
+150-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:75:9-92:26
+151            android:name="leakcanary.internal.activity.LeakLauncherActivity"
+151-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:76:13-77
+152            android:banner="@drawable/leak_canary_tv_icon"
+152-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:77:13-59
+153            android:enabled="@bool/leak_canary_add_launcher_icon"
+153-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:78:13-66
+154            android:exported="true"
+154-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:79:13-36
+155            android:icon="@mipmap/leak_canary_icon"
+155-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:80:13-52
+156            android:label="@string/leak_canary_display_activity_label"
+156-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:81:13-71
+157            android:targetActivity="leakcanary.internal.activity.LeakActivity"
+157-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:82:13-79
+158            android:taskAffinity="com.squareup.leakcanary.com.motionforge"
+158-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:83:13-76
+159            android:theme="@style/leak_canary_LeakCanary.Base" >
+159-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:84:13-63
+160            <intent-filter>
+160-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:85:13-91:29
+161                <action android:name="android.intent.action.MAIN" />
+161-->/root/motionforge/app/src/main/AndroidManifest.xml:43:17-69
+161-->/root/motionforge/app/src/main/AndroidManifest.xml:43:25-66
+162
+163                <category android:name="android.intent.category.LAUNCHER" />
+163-->/root/motionforge/app/src/main/AndroidManifest.xml:44:17-77
+163-->/root/motionforge/app/src/main/AndroidManifest.xml:44:27-74
+164                <!-- Android TV launcher intent -->
+165                <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
+165-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:90:17-86
+165-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:90:27-83
+166            </intent-filter>
+167        </activity-alias>
+168
+169        <activity
+169-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:94:9-100:68
+170            android:name="leakcanary.internal.RequestPermissionActivity"
+170-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:95:13-73
+171            android:excludeFromRecents="true"
+171-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:96:13-46
+172            android:icon="@mipmap/leak_canary_icon"
+172-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:97:13-52
+173            android:label="@string/leak_canary_storage_permission_activity_label"
+173-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:98:13-82
+174            android:taskAffinity="com.squareup.leakcanary.com.motionforge"
+174-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:99:13-76
+175            android:theme="@style/leak_canary_Theme.Transparent" />
+175-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:100:13-65
+176
+177        <receiver android:name="leakcanary.internal.NotificationReceiver" />
+177-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:102:9-77
+177-->[com.squareup.leakcanary:leakcanary-android-core:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/4b03c40c90924bd986eb530a4786a80f/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:102:19-74
+178
+179        <provider
+179-->[com.squareup.leakcanary:leakcanary-object-watcher-android:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/6d973d0aceadac28ee33a786ff561d16/transformed/leakcanary-object-watcher-android-2.14/AndroidManifest.xml:8:9-12:40
+180            android:name="leakcanary.internal.MainProcessAppWatcherInstaller"
+180-->[com.squareup.leakcanary:leakcanary-object-watcher-android:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/6d973d0aceadac28ee33a786ff561d16/transformed/leakcanary-object-watcher-android-2.14/AndroidManifest.xml:9:13-78
+181            android:authorities="com.motionforge.leakcanary-installer"
+181-->[com.squareup.leakcanary:leakcanary-object-watcher-android:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/6d973d0aceadac28ee33a786ff561d16/transformed/leakcanary-object-watcher-android-2.14/AndroidManifest.xml:10:13-72
+182            android:enabled="@bool/leak_canary_watcher_auto_install"
+182-->[com.squareup.leakcanary:leakcanary-object-watcher-android:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/6d973d0aceadac28ee33a786ff561d16/transformed/leakcanary-object-watcher-android-2.14/AndroidManifest.xml:11:13-69
+183            android:exported="false" />
+183-->[com.squareup.leakcanary:leakcanary-object-watcher-android:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/6d973d0aceadac28ee33a786ff561d16/transformed/leakcanary-object-watcher-android-2.14/AndroidManifest.xml:12:13-37
+184        <provider
+184-->[com.squareup.leakcanary:plumber-android:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/96234c86765a4e135d7cb3e928303887/transformed/plumber-android-2.14/AndroidManifest.xml:8:9-12:40
+185            android:name="leakcanary.internal.PlumberInstaller"
+185-->[com.squareup.leakcanary:plumber-android:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/96234c86765a4e135d7cb3e928303887/transformed/plumber-android-2.14/AndroidManifest.xml:9:13-64
+186            android:authorities="com.motionforge.plumber-installer"
+186-->[com.squareup.leakcanary:plumber-android:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/96234c86765a4e135d7cb3e928303887/transformed/plumber-android-2.14/AndroidManifest.xml:10:13-69
+187            android:enabled="@bool/leak_canary_plumber_auto_install"
+187-->[com.squareup.leakcanary:plumber-android:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/96234c86765a4e135d7cb3e928303887/transformed/plumber-android-2.14/AndroidManifest.xml:11:13-69
+188            android:exported="false" />
+188-->[com.squareup.leakcanary:plumber-android:2.14] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/96234c86765a4e135d7cb3e928303887/transformed/plumber-android-2.14/AndroidManifest.xml:12:13-37
+189
+190        <receiver
+190-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/5042bc96c0880eb92740a25f88c8e51c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+191            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+191-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/5042bc96c0880eb92740a25f88c8e51c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+192            android:directBootAware="false"
+192-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/5042bc96c0880eb92740a25f88c8e51c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+193            android:enabled="true"
+193-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/5042bc96c0880eb92740a25f88c8e51c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+194            android:exported="true"
+194-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/5042bc96c0880eb92740a25f88c8e51c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+195            android:permission="android.permission.DUMP" >
+195-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/5042bc96c0880eb92740a25f88c8e51c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+196            <intent-filter>
+196-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/5042bc96c0880eb92740a25f88c8e51c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+197                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+197-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/5042bc96c0880eb92740a25f88c8e51c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+197-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/5042bc96c0880eb92740a25f88c8e51c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+198            </intent-filter>
+199            <intent-filter>
+199-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/5042bc96c0880eb92740a25f88c8e51c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+200                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+200-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/5042bc96c0880eb92740a25f88c8e51c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+200-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/5042bc96c0880eb92740a25f88c8e51c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+201            </intent-filter>
+202            <intent-filter>
+202-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/5042bc96c0880eb92740a25f88c8e51c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+203                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+203-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/5042bc96c0880eb92740a25f88c8e51c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+203-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/5042bc96c0880eb92740a25f88c8e51c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+204            </intent-filter>
+205            <intent-filter>
+205-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/5042bc96c0880eb92740a25f88c8e51c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+206                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+206-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/5042bc96c0880eb92740a25f88c8e51c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+206-->[androidx.profileinstaller:profileinstaller:1.4.0] /data/data/com.termux/files/home/.gradle/caches/9.5.0/transforms/5042bc96c0880eb92740a25f88c8e51c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+207            </intent-filter>
+208        </receiver>
+209    </application>
+210
+211</manifest>

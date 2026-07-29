@@ -1,0 +1,42 @@
+[
+{
+  "message": "Start JSON generation. Platform version: 26 min SDK version: arm64-v8a",
+  "file": "/root/motionforge/app/src/main/cpp/CMakeLists.txt",
+  "tag": "debug|arm64-v8a"
+},
+{
+  "message": "rebuilding JSON /root/motionforge/app/.cxx/Debug/1t3p1b1b/arm64-v8a/android_gradle_build.json due to:",
+  "file": "/root/motionforge/app/src/main/cpp/CMakeLists.txt",
+  "tag": "debug|arm64-v8a"
+},
+{
+  "message": "- no fingerprint file, will remove stale configuration folder",
+  "file": "/root/motionforge/app/src/main/cpp/CMakeLists.txt",
+  "tag": "debug|arm64-v8a"
+},
+{
+  "message": "removing stale contents from \u0027/root/motionforge/app/.cxx/Debug/1t3p1b1b/arm64-v8a\u0027",
+  "file": "/root/motionforge/app/src/main/cpp/CMakeLists.txt",
+  "tag": "debug|arm64-v8a"
+},
+{
+  "message": "created folder \u0027/root/motionforge/app/.cxx/Debug/1t3p1b1b/arm64-v8a\u0027",
+  "file": "/root/motionforge/app/src/main/cpp/CMakeLists.txt",
+  "tag": "debug|arm64-v8a"
+},
+{
+  "message": "executing cmake /opt/android-sdk/cmake/3.22.1/bin/cmake \\\n  -H/root/motionforge/app/src/main/cpp \\\n  -DCMAKE_SYSTEM_NAME\u003dAndroid \\\n  -DCMAKE_EXPORT_COMPILE_COMMANDS\u003dON \\\n  -DCMAKE_SYSTEM_VERSION\u003d26 \\\n  -DANDROID_PLATFORM\u003dandroid-26 \\\n  -DANDROID_ABI\u003darm64-v8a \\\n  -DCMAKE_ANDROID_ARCH_ABI\u003darm64-v8a \\\n  -DANDROID_NDK\u003d/opt/android-sdk/ndk/29.0.14206865 \\\n  -DCMAKE_ANDROID_NDK\u003d/opt/android-sdk/ndk/29.0.14206865 \\\n  -DCMAKE_TOOLCHAIN_FILE\u003d/opt/android-sdk/ndk/29.0.14206865/build/cmake/android.toolchain.cmake \\\n  -DCMAKE_MAKE_PROGRAM\u003d/opt/android-sdk/cmake/3.22.1/bin/ninja \\\n  -DCMAKE_LIBRARY_OUTPUT_DIRECTORY\u003d/root/motionforge/app/build/intermediates/cxx/Debug/1t3p1b1b/obj/arm64-v8a \\\n  -DCMAKE_RUNTIME_OUTPUT_DIRECTORY\u003d/root/motionforge/app/build/intermediates/cxx/Debug/1t3p1b1b/obj/arm64-v8a \\\n  -DCMAKE_BUILD_TYPE\u003dDebug \\\n  -B/root/motionforge/app/.cxx/Debug/1t3p1b1b/arm64-v8a \\\n  -GNinja\n",
+  "file": "/root/motionforge/app/src/main/cpp/CMakeLists.txt",
+  "tag": "debug|arm64-v8a"
+},
+{
+  "message": "/opt/android-sdk/cmake/3.22.1/bin/cmake \\\n  -H/root/motionforge/app/src/main/cpp \\\n  -DCMAKE_SYSTEM_NAME\u003dAndroid \\\n  -DCMAKE_EXPORT_COMPILE_COMMANDS\u003dON \\\n  -DCMAKE_SYSTEM_VERSION\u003d26 \\\n  -DANDROID_PLATFORM\u003dandroid-26 \\\n  -DANDROID_ABI\u003darm64-v8a \\\n  -DCMAKE_ANDROID_ARCH_ABI\u003darm64-v8a \\\n  -DANDROID_NDK\u003d/opt/android-sdk/ndk/29.0.14206865 \\\n  -DCMAKE_ANDROID_NDK\u003d/opt/android-sdk/ndk/29.0.14206865 \\\n  -DCMAKE_TOOLCHAIN_FILE\u003d/opt/android-sdk/ndk/29.0.14206865/build/cmake/android.toolchain.cmake \\\n  -DCMAKE_MAKE_PROGRAM\u003d/opt/android-sdk/cmake/3.22.1/bin/ninja \\\n  -DCMAKE_LIBRARY_OUTPUT_DIRECTORY\u003d/root/motionforge/app/build/intermediates/cxx/Debug/1t3p1b1b/obj/arm64-v8a \\\n  -DCMAKE_RUNTIME_OUTPUT_DIRECTORY\u003d/root/motionforge/app/build/intermediates/cxx/Debug/1t3p1b1b/obj/arm64-v8a \\\n  -DCMAKE_BUILD_TYPE\u003dDebug \\\n  -B/root/motionforge/app/.cxx/Debug/1t3p1b1b/arm64-v8a \\\n  -GNinja\n",
+  "file": "/root/motionforge/app/src/main/cpp/CMakeLists.txt",
+  "tag": "debug|arm64-v8a"
+},
+{
+  "message": "JSON generation completed with problem. Exception: org.gradle.process.ProcessExecutionException: A problem occurred starting process \u0027command \u0027/opt/android-sdk/cmake/3.22.1/bin/cmake\u0027\u0027",
+  "file": "/root/motionforge/app/src/main/cpp/CMakeLists.txt",
+  "tag": "debug|arm64-v8a"
+}
+]
