@@ -3,11 +3,8 @@ workflows:
     name: Build MotionForge APK
     max_build_duration: 60
     instance_type: mac_mini_m1
-    environment:
-      groups:
-        - default
     scripts:
-      - name: Set gradle permissions
+      - name: Set permissions
         script: |
           chmod +x gradlew
       - name: Build APK
